@@ -1,0 +1,26 @@
+# Python编译文件
+python_impl/__pycache__/
+python_impl/*.py[cod]
+python_impl/*$py.class
+
+# 虚拟环境
+python_impl/venv/
+python_impl/env/
+python_impl/ENV/
+python_impl/.venv/
+python_impl/.pipenv/
+python_impl/pip-log.txt
+
+# IDE配置文件
+python_impl/.vscode/
+python_impl/.idea/
+python_impl/*.sublime-workspace
+python_impl/*.sublime-project
+python_impl/.trae/
+python_impl/.cursor/
+
+# 构建相关
+python_impl/build/
+python_impl/dist/
+python_impl/*.egg-info/
+python_impl/.eggs/
